@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Luis — Sprite Animation F2025</title>
+  <link rel="stylesheet" href="m-style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="title">Luis — Sprite Animation F2025</h1>
+  </header>
+
+  <main class="page">
+    <section class="description-box">
+      <p>
+        <strong>Animated Turnip Sprite Effect!</strong><br />
+        This animation uses a sprite sheet of Turnip frames. The JavaScript cycles through frames, drawing a different part of the image to the canvas quickly. Notice how the Turnip grows and blinks, creating a dynamic effect.
+      </p>
+    </section>
+
+    <!-- Hidden sprite image used as source for drawImage -->
+    <img id="mandrake" src="https://www.frankslaboratory.co.uk/downloads/105/mandrake.png" alt="mandrake sprite sheet" />
+
+    <div id="container">
+      <aside id="controls" aria-label="Animation controls">
+        <p>Play animation:</p>
+        <label><input type="radio" name="animation" id="all" checked /> All</label>
+        <label><input type="radio" name="animation" id="grow" /> Grow</label>
+        <label><input type="radio" name="animation" id="wink" /> Wink</label>
+        <label><input type="radio" name="animation" id="float" /> Float</label>
+        <label><input type="radio" name="animation" id="hide" /> Hide</label>
+      </aside>
+
+      <div class="canvas-wrap">
+        <canvas id="canvas1" aria-label="Mandrake sprite canvas"></canvas>
+      </div>
+    </div>
+  </main>
+
+  <script src="m-script.js" defer></script>
+</body>
+</html>
